@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Stake Video Poker Guard (9/6 JoB)",
+  "version": "1.1",
+  "description": "Blocks suboptimal Draw clicks in Stake Video Poker using 9/6 Jacks or Better strategy.",
+  "content_scripts": [
+    {
+      "matches": ["https://stake.us/*", "https://*.stake.us/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
